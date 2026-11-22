@@ -51,6 +51,11 @@ Python-Automation-2026/
 │   ├── requirements.txt
 │   └── README.md
 ├── 04-emails-and-reports/
+│   ├── main.py
+│   ├── sales.csv
+│   ├── requirements.txt
+│   ├── README.md
+│   └── tests/
 ├── 05-excel-and-csv/
 ├── 06-scheduling-tasks/
 ├── 07-apis-and-webhooks/
@@ -105,6 +110,20 @@ python main.py
 ```
 
 The collector saves the returned posts to `output/posts_report.csv`.
+
+### Continue with Part 4
+
+Open the Part 4 reporting project directory, install its dependency, and
+generate the weekly sales report:
+
+```powershell
+cd 04-emails-and-reports
+python -m pip install -r requirements.txt
+python main.py
+```
+
+The project reads `sales.csv` and creates
+`output/weekly_sales_report.docx`.
 
 ## Automation Mindset
 
