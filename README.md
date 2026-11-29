@@ -125,6 +125,21 @@ python main.py
 The project reads `sales.csv` and creates
 `output/weekly_sales_report.docx`.
 
+### Continue with Part 5
+
+Open the Part 5 Excel and CSV project directory, install its dependencies,
+and generate the business report:
+
+```powershell
+cd 05-excel-and-csv
+python -m pip install -r requirements.txt
+python main.py
+```
+
+The project reads `sales.csv`, validates the records, and creates
+`output/business_report.xlsx`. The sample data contains ten transactions
+with total revenue of GHS 49,700.00.
+
 ## Automation Mindset
 
 Before automating a task, identify:
