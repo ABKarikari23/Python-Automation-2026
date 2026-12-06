@@ -58,6 +58,12 @@ Python-Automation-2026/
 │   └── tests/
 ├── 05-excel-and-csv/
 ├── 06-scheduling-tasks/
+│   ├── generate_report.py
+│   ├── scheduler.py
+│   ├── sales.csv
+│   ├── requirements.txt
+│   ├── README.md
+│   └── tests/
 ├── 07-apis-and-webhooks/
 ├── 08-logging-and-monitoring/
 ├── 09-secure-automation/
@@ -139,6 +145,21 @@ python main.py
 The project reads `sales.csv`, validates the records, and creates
 `output/business_report.xlsx`. The sample data contains ten transactions
 with total revenue of GHS 49,700.00.
+
+### Continue with Part 6
+
+Open the Part 6 scheduling project directory, install its dependencies, and
+generate a sales report:
+
+```powershell
+cd 06-scheduling-tasks
+python -m pip install -r requirements.txt
+python generate_report.py
+```
+
+The sample data produces total revenue of GHS 16,500.00. To run the report
+automatically every morning at 7:00 AM, start the in-process scheduler with
+`python scheduler.py` and keep it running.
 
 ## Automation Mindset
 
