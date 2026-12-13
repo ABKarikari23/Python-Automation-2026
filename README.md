@@ -65,6 +65,12 @@ Python-Automation-2026/
 │   ├── README.md
 │   └── tests/
 ├── 07-apis-and-webhooks/
+│   ├── app.py
+│   ├── test_order.py
+│   ├── orders.csv
+│   ├── requirements.txt
+│   ├── README.md
+│   └── tests/
 ├── 08-logging-and-monitoring/
 ├── 09-secure-automation/
 └── 10-complete-automation-project/
@@ -160,6 +166,21 @@ python generate_report.py
 The sample data produces total revenue of GHS 16,500.00. To run the report
 automatically every morning at 7:00 AM, start the in-process scheduler with
 `python scheduler.py` and keep it running.
+
+### Continue with Part 7
+
+Open the Part 7 API and webhook project directory, install its dependencies,
+and start the local Flask receiver:
+
+```powershell
+cd 07-apis-and-webhooks
+python -m pip install -r requirements.txt
+python app.py
+```
+
+In a second terminal, send a test order with `python test_order.py`. The
+application calculates a total of GHS 4,660.00 for the sample order and adds
+the record to `orders.csv`.
 
 ## Automation Mindset
 
