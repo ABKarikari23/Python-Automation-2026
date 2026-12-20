@@ -72,6 +72,11 @@ Python-Automation-2026/
 │   ├── README.md
 │   └── tests/
 ├── 08-logging-and-monitoring/
+│   ├── main.py
+│   ├── sales.csv
+│   ├── README.md
+│   ├── tests/
+│   └── logs/
 ├── 09-secure-automation/
 └── 10-complete-automation-project/
 ```
@@ -181,6 +186,19 @@ python app.py
 In a second terminal, send a test order with `python test_order.py`. The
 application calculates a total of GHS 4,660.00 for the sample order and adds
 the record to `orders.csv`.
+
+### Continue with Part 8
+
+Open the Part 8 logging and monitoring project directory and process the
+sample sales data:
+
+```powershell
+cd 08-logging-and-monitoring
+python main.py
+```
+
+The project validates each CSV record, logs rejected rows and failures,
+tracks execution duration, and records a total revenue of GHS 14,150.00.
 
 ## Automation Mindset
 
