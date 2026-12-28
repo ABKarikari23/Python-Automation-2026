@@ -78,6 +78,16 @@ Python-Automation-2026/
 │   ├── tests/
 │   └── logs/
 ├── 09-secure-automation/
+│   ├── main.py
+│   ├── config.py
+│   ├── .env.example
+│   ├── .gitignore
+│   ├── requirements.txt
+│   ├── README.md
+│   ├── input/
+│   ├── output/
+│   ├── logs/
+│   └── tests/
 └── 10-complete-automation-project/
 ```
 
@@ -199,6 +209,21 @@ python main.py
 
 The project validates each CSV record, logs rejected rows and failures,
 tracks execution duration, and records a total revenue of GHS 14,150.00.
+
+### Continue with Part 9
+
+Open the Part 9 secure automation project directory and generate the protected
+sales report:
+
+```powershell
+cd 09-secure-automation
+python -m pip install -r requirements.txt
+python main.py
+```
+
+The project separates configuration from source code, restricts file access
+to approved directories, validates input, and writes a total of GHS 14,150.00
+without exposing credentials in logs.
 
 ## Automation Mindset
 
